@@ -13,7 +13,7 @@ Data: **24/09/2026 (quinta-feira)**
 
 Tecnologias e tópicos abordados: **Segurança, OWASP, Design de Código, Testes de Software, Web Development, Inteligência Artificial, Containers, Kubernetes, Observabilidade, Grafana, Prometheus, Engenharia de Software, Arquitetura de Soluções, Ataques de Supply Chain, REST APIs, Web Development, LLMs, Microsoft Azure, .NET, ASP.NET Core, Node.js, JWT, Snyk, Trivy, SQL, Databases, NoSQL, Least Privilege, API Gateways, Azure API Management, APISIX, Kong, Rate Limit, OWASP Top 10 2025, OWASP Top 10 API Security Risks 2023, OWASP GenAI LLM Top 10 2026, OWASP Cheat Sheet Series, Cybersegurança, NVIDIA NeMo Guardrails, AI Gateways...**
 
-Total de participantes: **280 pessoas (estimativa)** 
+Total de participantes: **285 pessoas (estimativa)** 
 
 Número de participantes - presencial: **185 pessoas (estimativa)**
 
