@@ -26,3 +26,13 @@ Local: **PRO MAGNO Centro de Eventos - Avenida Professora Ida Kolb, 513 - Jardim
 Para acessar todas as fotos desta apresentação clique neste [**link**](img/).
 
 Deixo aqui meus agradecimentos ao **Nagib Sabbag Filho (Microsoft MVP)**, ao **Haldny Santos**, ao **Ivo Roberto Batistela** e ao **Douglas Siviotti**, que coordenaram a **trilha de Design de Código** e me deram todo o apoio para que eu palestrasse nesta edição do **TDC**.
+
+---
+
+![Renato palestrando ](img/design-codigo-28.jpg)
+
+![Renato palestrando ](img/design-codigo-30.jpg)
+
+![Renato palestrando ](img/design-codigo-25.jpg)
+
+![Renato palestrando ](img/design-codigo-31.jpg)
