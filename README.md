@@ -44,3 +44,9 @@ Deixo aqui meus agradecimentos ao **Nagib Sabbag Filho (Microsoft MVP)**, ao **H
 ![Renato palestrando 7](img/design-codigo-08.jpeg)
 
 ![Renato palestrando 8](img/design-codigo-09.jpeg)
+
+![Renato palestrando 9](img/design-codigo-12.jpeg)
+
+![Renato palestrando 10](img/design-codigo-19.jpeg)
+
+![Público](img/design-codigo-22.jpg)
